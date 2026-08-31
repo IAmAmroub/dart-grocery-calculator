@@ -21,4 +21,16 @@ void main() {
   // Calculate tax and final price.
   double taxAmount = totalPrice * taxRate;
   double totalWithTax = totalPrice + taxAmount;
+
+  // Print the results.
+  print('Grocery Items:');
+
+  for (var item in groceryItems) {
+    print('${item['name']}: ${item['price']}');
+  }
+
+  print('--------------------');
+  print('Total price: ${totalPrice}');
+  print('Tax (10%): ${taxAmount}');
+  print('Total with tax: ${totalWithTax}');
 }

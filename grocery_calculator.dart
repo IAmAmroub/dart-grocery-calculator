@@ -7,4 +7,18 @@ void main() {
     {'name': 'Apples', 'price': 12.50},
     {'name': 'Rice', 'price': 25.00},
   ];
+
+  // Tax rate remains constant throughout the program.
+  const double taxRate = 0.10;
+
+  double totalPrice = 0;
+
+  // Calculate the total price of all grocery items.
+  for (var item in groceryItems) {
+    totalPrice += item['price'];
+  }
+
+  // Calculate tax and final price.
+  double taxAmount = totalPrice * taxRate;
+  double totalWithTax = totalPrice + taxAmount;
 }
